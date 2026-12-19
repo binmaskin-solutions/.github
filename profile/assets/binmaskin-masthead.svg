@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Bin Maskin editorial masthead</title>
+  <desc id="desc">An abstract, architectural line study in cream, navy and muted bronze.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F7F4EF"/><stop offset="1" stop-color="#EFEBE3"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="256" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="256" fill="url(#paper)"/>
+    <path d="M56 57H1144M56 199H1144" fill="none" stroke="#8A7A5C" stroke-opacity=".28"/>
+    <path d="M56 128H435M765 128H1144" fill="none" stroke="#111C2D" stroke-opacity=".17" stroke-dasharray="2 7"/>
+    <path d="M430 199 565 64 700 199H430Z" fill="#E5DDD0"/>
+    <path d="M500 199 635 64 770 199H500Z" fill="#F7F4EF"/>
+    <path d="M430 199 565 64 700 199M500 199 635 64 770 199M565 64H635M430 199H770" fill="none" stroke="#111C2D" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M467 199 599 67 731 199" fill="none" stroke="#8A7A5C" stroke-width="1.8"/>
+    <path d="M56 57h24m-24 0v24m1088-24h-24m24 0v24M56 199h24m-24 0v-24m1088 24h-24m24 0v-24" stroke="#8A7A5C" stroke-width="1.5" fill="none"/>
+    <circle cx="600" cy="128" r="4" fill="#8A7A5C"/>
+  </g>
+</svg>
